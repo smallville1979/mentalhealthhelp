@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mental Health Help UK 💙 — Free Support, Real Counselling, No Waiting</title>
+  <meta name="description" content="Free mental health support in the UK. Crisis lines, free counselling, online CBT, no-waiting-list options. Honest about what works and what doesn't.">
+  <meta property="og:title" content="Mental Health Help UK 💙 — Free & Low Cost Support">
+  <meta property="og:description" content="Real help. No waiting lists. Samaritans, Shout, free CBT, cheap counselling. Honest about the NHS.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://smallville1979.github.io/mental-health/">
+  <script src="https://smallville1979.github.io/kit/kit.js" defer></script>
+
+  <style>
+    :root {
+      --blue: #4a9eff;
+      --blue-dark: #1a6fd4;
+      --purple: #9b6dff;
+      --teal: #00bcd4;
+      --green: #00c853;
+      --red: #ff5252;
+      --amber: #ffab40;
+      --dark: #0d0d0d;
+      --card: #161616;
+      --card2: #1c1c1c;
+      --text: #f0f0f0;
+      --muted: #999;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--dark);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      padding-bottom: 60px;
+    }
+
+    /* CRISIS BANNER — top of everything */
+    .crisis-banner {
+      background: #1a0a2e;
+      border-bottom: 3px solid var(--purple);
+      padding: 14px 16px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .crisis-banner p { color: #ddd; margin-bottom: 8px; }
+    .crisis-numbers {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .crisis-num {
+      background: var(--purple);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .crisis-num.teal { background: var(--teal); color: #000; }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #0a0a1a 0%, #0d0d1e 50%, #0d0d0d 100%);
+      border-bottom: 3px solid var(--blue);
+      padding: 44px 20px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 25% 60%, rgba(74,158,255,0.09) 0%, transparent 55%),
+        radial-gradient(ellipse at 75% 30%, rgba(155,109,255,0.06) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--blue);
+      color: #000;
+      font-weight: 900;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 5px 16px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 7vw, 50px);
+      font-weight: 900;
+      line-height: 1.1;
+      color: #fff;
+      margin-bottom: 14px;
+      letter-spacing: -0.5px;
+    }
+    .hero h1 span { color: var(--blue); }
+    .hero p {
+      font-size: clamp(15px, 3.5vw, 18px);
+      color: #bbb;
+      max-width: 540px;
+      margin: 0 auto 26px;
+    }
+    .hero-pills {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .hero-pill {
+      background: #1e1e2e;
+      border: 1px solid #2a2a4a;
+      color: #ccc;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: border-color .15s, color .15s;
+    }
+    .hero-pill:hover { border-color: var(--blue); color: var(--blue); }
+
+    /* HONEST BOX */
+    .honest-box {
+      background: #0e0e1a;
+      border: 1px solid #2a2a4a;
+      border-radius: var(--radius);
+      padding: 22px;
+      margin: 24px 16px;
+      max-width: 860px;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 14px;
+      color: #ccc;
+      line-height: 1.6;
+    }
+    .honest-box strong { color: var(--blue); display: block; margin-bottom: 8px; font-size: 15px; }
+
+    /* SECTION */
+    .section {
+      padding: 36px 16px 8px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .section-label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+    .section-label.purple { color: var(--purple); }
+    .section-label.teal { color: var(--teal); }
+    .section-label.amber { color: var(--amber); }
+    .section-label.green { color: var(--green); }
+    .section h2 {
+      font-size: clamp(20px, 5vw, 28px);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 6px;
+      letter-spacing: -0.3px;
+    }
+    .section .sub { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+
+    /* CARDS */
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media(min-width:560px) { .card-grid { grid-template-columns: 1fr 1fr; } }
+    @media(min-width:820px) { .card-grid { grid-template-columns: 1fr 1fr 1fr; } }
+
+    .card {
+      background: var(--card);
+      border: 1px solid #252525;
+      border-radius: var(--radius);
+      padding: 18px;
+      transition: border-color .15s, transform .15s;
+    }
+    .card:hover { border-color: var(--blue); transform: translateY(-2px); }
+    .card.purple:hover { border-color: var(--purple); }
+    .card.teal:hover { border-color: var(--teal); }
+    .card.green:hover { border-color: var(--green); }
+    .card.amber:hover { border-color: var(--amber); }
+
+    .card-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .card-emoji { font-size: 24px; flex-shrink: 0; }
+    .card h3 { font-size: 15px; font-weight: 700; color: #fff; }
+    .card p { font-size: 13px; color: var(--muted); line-height: 1.55; margin-bottom: 14px; }
+
+    .tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    .tag-green { background: rgba(0,200,83,0.15); color: var(--green); }
+    .tag-blue { background: rgba(74,158,255,0.15); color: var(--blue); }
+    .tag-purple { background: rgba(155,109,255,0.15); color: var(--purple); }
+    .tag-amber { background: rgba(255,171,64,0.15); color: var(--amber); }
+    .tag-red { background: rgba(255,82,82,0.15); color: var(--red); }
+
+    .card-link {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(74,158,255,0.3);
+      padding-bottom: 1px;
+      transition: border-color .15s;
+    }
+    .card-link:hover { border-color: var(--blue); }
+    .card-link.purple { color: var(--purple); border-color: rgba(155,109,255,0.3); }
+    .card-link.teal { color: var(--teal); border-color: rgba(0,188,212,0.3); }
+    .card-link.green { color: var(--green); border-color: rgba(0,200,83,0.3); }
+
+    /* BIG CRISIS CARDS */
+    .crisis-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media(min-width:560px) { .crisis-grid { grid-template-columns: 1fr 1fr; } }
+
+    .crisis-card {
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .crisis-card.purple { background: #1a0a2e; border: 1px solid rgba(155,109,255,0.3); }
+    .crisis-card.blue { background: #0a1a2e; border: 1px solid rgba(74,158,255,0.3); }
+    .crisis-card.teal { background: #002020; border: 1px solid rgba(0,188,212,0.3); }
+    .crisis-card.green { background: #002010; border: 1px solid rgba(0,200,83,0.3); }
+
+    .crisis-card .icon { font-size: 32px; flex-shrink: 0; }
+    .crisis-card h3 { font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 4px; }
+    .crisis-card .number { font-size: 22px; font-weight: 900; margin-bottom: 6px; }
+    .crisis-card.purple .number { color: var(--purple); }
+    .crisis-card.blue .number { color: var(--blue); }
+    .crisis-card.teal .number { color: var(--teal); }
+    .crisis-card.green .number { color: var(--green); }
+    .crisis-card p { font-size: 13px; color: #aaa; line-height: 1.5; }
+    .crisis-card a {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    .crisis-card.purple a { background: var(--purple); color: #fff; }
+    .crisis-card.blue a { background: var(--blue); color: #000; }
+    .crisis-card.teal a { background: var(--teal); color: #000; }
+    .crisis-card.green a { background: var(--green); color: #000; }
+
+    /* RATING BOX */
+    .rating-box {
+      background: var(--card2);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 12px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .rating-icon { font-size: 28px; flex-shrink: 0; }
+    .rating-box h3 { font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+    .rating-box p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .verdict {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+    .verdict-yes { background: rgba(0,200,83,0.2); color: var(--green); }
+    .verdict-maybe { background: rgba(255,171,64,0.2); color: var(--amber); }
+    .verdict-no { background: rgba(255,82,82,0.2); color: var(--red); }
+
+    /* DIVIDER */
+    hr.divider {
+      border: none;
+      border-top: 1px solid #1e1e1e;
+      margin: 36px auto 0;
+      max-width: 860px;
+    }
+
+    /* NETWORK */
+    .network-section {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+    .network-section h2 { font-size: 14px; font-weight: 700; color: var(--muted); margin-bottom: 14px; letter-spacing: 1px; text-transform: uppercase; }
+    .network-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    @media(min-width:600px) { .network-grid { grid-template-columns: repeat(3,1fr); } }
+    .net-link {
+      background: #141414;
+      border: 1px solid #222;
+      border-radius: 10px;
+      padding: 12px 14px;
+      text-decoration: none;
+      color: #bbb;
+      font-size: 13px;
+      font-weight: 600;
+      transition: border-color .15s, color .15s;
+    }
+    .net-link:hover { border-color: var(--blue); color: var(--blue); }
+    .net-link span { display: block; font-size: 18px; margin-bottom: 4px; }
+
+    /* SHARE */
+    .share-nudge {
+      background: linear-gradient(135deg, #0a0a1e, #0d0d0d);
+      border-top: 2px solid var(--blue);
+      padding: 28px 16px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .share-nudge h3 { font-size: 18px; font-weight: 900; color: #fff; margin-bottom: 6px; }
+    .share-nudge p { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+    .share-btn {
+      display: inline-block;
+      background: #25d366;
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<!-- CRISIS BANNER — always first -->
+<div class="crisis-banner">
+  <p>⚠️ In crisis right now? These work 24/7 — no waiting, no referral:</p>
+  <div class="crisis-numbers">
+    <a href="tel:116123" class="crisis-num">📞 Samaritans 116 123</a>
+    <a href="sms:85258" class="crisis-num teal">💬 Text SHOUT to 85258</a>
+    <a href="tel:111" class="crisis-num" style="background:#555;">📞 NHS 111 (option 2)</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">💙 UK Only · Free · No Judgment</div>
+  <h1>Mental Health Help<br><span>That Actually Exists</span></h1>
+  <p>Real support. Honest about what works. No empty promises about waiting lists that don't exist.</p>
+  <div class="hero-pills">
+    <a href="#crisis" class="hero-pill">🆘 Crisis Now</a>
+    <a href="#free-talk" class="hero-pill">💬 Free Talk</a>
+    <a href="#online-cbt" class="hero-pill">🧠 Online CBT</a>
+    <a href="#cheap-counselling" class="hero-pill">💷 Cheap Counselling</a>
+    <a href="#self-help" class="hero-pill">📱 Self Help</a>
+    <a href="#honest" class="hero-pill">⚠️ Honest Guide</a>
+  </div>
+</div>
+
+<!-- HONEST BOX -->
+<div class="honest-box">
+  <strong>Honest first — because you deserve it</strong>
+  NHS Talking Therapies has over 118,000 people waiting for a first appointment. The crisis team is patchy. 111 option 2 varies by region. We're not going to pretend otherwise. What we <em>will</em> do is show you everything that actually works right now — free or nearly free — while you wait for the system to catch up.
+</div>
+
+<!-- CRISIS -->
+<div id="crisis" class="section">
+  <div class="section-label purple">Right Now</div>
+  <h2>If You're in Crisis</h2>
+  <p class="sub">These work tonight. No referral. No waiting room. No GP needed.</p>
+
+  <div class="crisis-grid">
+    <div class="crisis-card purple">
+      <div class="icon">📞</div>
+      <div>
+        <div class="verdict verdict-yes">✅ Gold Standard</div>
+        <h3>Samaritans</h3>
+        <div class="number">116 123</div>
+        <p>Free. 24/7. Human voice. No script. Just someone who listens. Been going since 1953. Still the best thing available for a bad night.</p>
+        <a href="https://www.samaritans.org" target="_blank" rel="noopener noreferrer">samaritans.org →</a>
+      </div>
+    </div>
+
+    <div class="crisis-card teal">
+      <div class="icon">💬</div>
+      <div>
+        <div class="verdict verdict-yes">✅ Great for Texters</div>
+        <h3>Shout</h3>
+        <div class="number">Text SHOUT to 85258</div>
+        <p>Can't talk? Text instead. Clinically-led crisis text line. 24/7. Free. If you're the type who can't say the words out loud — this is for you.</p>
+        <a href="https://giveusashout.org" target="_blank" rel="noopener noreferrer">giveusashout.org →</a>
+      </div>
+    </div>
+
+    <div class="crisis-card blue">
+      <div class="icon">🏥</div>
+      <div>
+        <div class="verdict verdict-maybe">⚠️ Varies by Region</div>
+        <h3>NHS 111 Option 2</h3>
+        <div class="number">111</div>
+        <p>Mental health crisis line — press option 2. Being rolled out nationally from April 2026 but quality varies massively by where you are. Worth trying. Not guaranteed.</p>
+        <a href="https://111.nhs.uk" target="_blank" rel="noopener noreferrer">111.nhs.uk →</a>
+      </div>
+    </div>
+
+    <div class="crisis-card green">
+      <div class="icon">🗺️</div>
+      <div>
+        <div class="verdict verdict-yes">✅ Best Local Finder</div>
+        <h3>Hub of Hope</h3>
+        <div class="number">Free App</div>
+        <p>Enter your postcode. Instantly see every mental health service near you — NHS, charity, peer support, crisis. 13,000+ services. This is the one to download right now.</p>
+        <a href="https://hubofhope.co.uk" target="_blank" rel="noopener noreferrer">hubofhope.co.uk →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- FREE TALK -->
+<div id="free-talk" class="section">
+  <div class="section-label">Free — No Waiting</div>
+  <h2>Free Support You Can Access Now</h2>
+  <p class="sub">No referral. No waiting list. No cost.</p>
+
+  <div class="card-grid">
+    <div class="card purple">
+      <div class="tag tag-green">Free · 24/7</div>
+      <div class="card-top"><span class="card-emoji">🧠</span><h3>Everyturn</h3></div>
+      <p>Tom uses this. Lived-experience workers — people who've been through it themselves. 48-hour callback. Practical and emotional support. Newcastle-based but worth checking if they cover your area.</p>
+      <a href="https://www.everyturn.org" class="card-link purple" target="_blank" rel="noopener noreferrer">everyturn.org →</a>
+    </div>
+
+    <div class="card teal">
+      <div class="tag tag-blue">Free · Online</div>
+      <div class="card-top"><span class="card-emoji">💻</span><h3>Kooth</h3></div>
+      <p>Free online counselling and support for young people aged 11-25. NHS-commissioned. Anonymous. No waiting list for the drop-in chat. BACP accredited. Available evenings and weekends.</p>
+      <a href="https://www.kooth.com" class="card-link teal" target="_blank" rel="noopener noreferrer">kooth.com →</a>
+    </div>
+
+    <div class="card">
+      <div class="tag tag-purple">Free · Specialist</div>
+      <div class="card-top"><span class="card-emoji">💔</span><h3>Cruse Bereavement</h3></div>
+      <p>Possible_Cable lost a pet. People lose people. Cruse provides free counselling for grief and bereavement. No GP referral needed. National helpline plus local face-to-face sessions.</p>
+      <a href="https://www.cruse.org.uk" class="card-link" target="_blank" rel="noopener noreferrer">cruse.org.uk →</a>
+    </div>
+
+    <div class="card">
+      <div class="tag tag-purple">Free · Specialist</div>
+      <div class="card-top"><span class="card-emoji">🤝</span><h3>Mind — Local Services</h3></div>
+      <p>About 100 local Mind centres across England and Wales run free services — some deliver NHS therapy too. Hit or miss depending on your area. Use the local finder to see what's actually available near you.</p>
+      <a href="https://www.mind.org.uk/information-support/local-minds/" class="card-link" target="_blank" rel="noopener noreferrer">Find local Mind →</a>
+    </div>
+
+    <div class="card">
+      <div class="tag tag-green">Free · Work</div>
+      <div class="card-top"><span class="card-emoji">💼</span><h3>Employee Assistance Programme</h3></div>
+      <p>If you're employed — your employer probably offers free confidential counselling sessions through an EAP. Most people never use it. You don't have to tell your manager. Ring HR and ask quietly.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag tag-blue">Free · Students</div>
+      <div class="card-top"><span class="card-emoji">🎓</span><h3>University Counselling</h3></div>
+      <p>If you're a student — your university or college has free counselling. Often quicker than NHS. Book through the student services website or student union. Don't pay privately if this is available.</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ONLINE CBT -->
+<div id="online-cbt" class="section">
+  <div class="section-label teal">No Waiting List</div>
+  <h2>Online CBT — Start Today</h2>
+  <p class="sub">Evidence-based. Free or cheap. You do it at your own pace. Better than waiting 6 months.</p>
+
+  <div class="card-grid">
+    <div class="card teal">
+      <div class="tag tag-blue">Free · Evidence-Based</div>
+      <div class="card-top"><span class="card-emoji">🖥️</span><h3>Overcome.org</h3></div>
+      <p>Tom uses this. Self-paced online CBT courses for anxiety, depression, OCD, PTSD. Evidence-based. No waiting list. Works. Not flashy — but it genuinely helps if you put the work in.</p>
+      <a href="https://www.overcome.org" class="card-link teal" target="_blank" rel="noopener noreferrer">overcome.org →</a>
+    </div>
+
+    <div class="card teal">
+      <div class="tag tag-blue">Free via NHS</div>
+      <div class="card-top"><span class="card-emoji">☁️</span><h3>SilverCloud</h3></div>
+      <p>Free online CBT platform used by the NHS. Programmes for anxiety, depression, stress, sleep, and money worries. Access via self-referral to NHS Talking Therapies or directly in some areas. 6-8 week programmes at your own pace.</p>
+      <a href="https://www.silvercloudhealth.com" class="card-link teal" target="_blank" rel="noopener noreferrer">silvercloudhealth.com →</a>
+    </div>
+
+    <div class="card teal">
+      <div class="tag tag-blue">Free · Sleep</div>
+      <div class="card-top"><span class="card-emoji">😴</span><h3>Sleepio</h3></div>
+      <p>Clinically proven CBT for insomnia and sleep problems. Free via NHS in many areas. 6 sessions. If your mental health is tangled up with not sleeping — this is worth trying first.</p>
+      <a href="https://www.sleepio.com" class="card-link teal" target="_blank" rel="noopener noreferrer">sleepio.com →</a>
+    </div>
+
+    <div class="card teal">
+      <div class="tag tag-blue">Free · Anxiety</div>
+      <div class="card-top"><span class="card-emoji">🌅</span><h3>Daylight App</h3></div>
+      <p>CBT-based app for anxiety. Clinically proven. Free in many NHS regions — check with your GP or self-refer to Talking Therapies. A few minutes a day. Good for the 3am spiral.</p>
+      <a href="https://trydaylight.com" class="card-link teal" target="_blank" rel="noopener noreferrer">trydaylight.com →</a>
+    </div>
+
+    <div class="card teal">
+      <div class="tag tag-blue">Free · Self-Help</div>
+      <div class="card-top"><span class="card-emoji">📚</span><h3>Every Mind Matters (NHS)</h3></div>
+      <p>NHS's own self-help platform. Personalised action plan, free tools, guided exercises. Not therapy — but a solid starting point if you're not sure where to begin.</p>
+      <a href="https://www.nhs.uk/every-mind-matters/" class="card-link teal" target="_blank" rel="noopener noreferrer">nhs.uk/every-mind-matters →</a>
+    </div>
+
+    <div class="card teal">
+      <div class="tag tag-blue">Free · Young People</div>
+      <div class="card-top"><span class="card-emoji">📱</span><h3>Headspace (Student)</h3></div>
+      <p>Mindfulness and meditation app. Free for students via many universities. Reduced cost for low income. Not CBT — but useful as a daily tool alongside other support.</p>
+      <a href="https://www.headspace.com" class="card-link teal" target="_blank" rel="noopener noreferrer">headspace.com →</a>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- CHEAP COUNSELLING -->
+<div id="cheap-counselling" class="section">
+  <div class="section-label amber">Low Cost · Real Therapists</div>
+  <h2>Cheap Counselling That's Actually Good</h2>
+  <p class="sub">Trainee therapists supervised by qualified professionals. £10-30/session. Often no waiting list.</p>
+
+  <div class="honest-box" style="margin: 0 0 20px;">
+    <strong>Why trainee therapists work</strong>
+    Trainee counsellors in their final year are doing the same work as qualified therapists — but supervised closely by experienced practitioners. They're often more motivated, more attentive, and more available. £10-30/session. Often start within days not months.
+  </div>
+
+  <div class="card-grid">
+    <div class="card amber">
+      <div class="tag tag-amber">£28/session · No Wait</div>
+      <div class="card-top"><span class="card-emoji">🇬🇧</span><h3>UK Counselling Network</h3></div>
+      <p>£28/session standard rate. Aim to have you matched with a counsellor within 1 week. No waiting list. Online or in-person. Supervised trainees from UK training centres. Self-referral — no GP needed.</p>
+      <a href="https://ukcounsellingnetwork.co.uk" class="card-link" style="color:var(--amber);border-color:rgba(255,171,64,0.3);" target="_blank" rel="noopener noreferrer">ukcounsellingnetwork.co.uk →</a>
+    </div>
+
+    <div class="card amber">
+      <div class="tag tag-amber">£30/session · UK-wide</div>
+      <div class="card-top"><span class="card-emoji">💬</span><h3>Affordable Counselling Network</h3></div>
+      <p>£30/session, concessionary rates available. 150+ counsellors. Matched by background, experience, culture. Online. Covers anxiety, depression, bereavement, trauma, relationships.</p>
+      <a href="https://affordablecounsellingnetwork.co.uk" class="card-link" style="color:var(--amber);border-color:rgba(255,171,64,0.3);" target="_blank" rel="noopener noreferrer">affordablecounsellingnetwork.co.uk →</a>
+    </div>
+
+    <div class="card amber">
+      <div class="tag tag-amber">Free · Charity</div>
+      <div class="card-top"><span class="card-emoji">🧡</span><h3>Free Psychotherapy Network</h3></div>
+      <p>Qualified psychotherapists offering genuinely free therapy to people on low incomes. No current waiting list. Self-referral. If you genuinely can't afford anything — start here.</p>
+      <a href="https://freepsychotherapynetwork.com" class="card-link" style="color:var(--amber);border-color:rgba(255,171,64,0.3);" target="_blank" rel="noopener noreferrer">freepsychotherapynetwork.com →</a>
+    </div>
+
+    <div class="card amber">
+      <div class="tag tag-amber">£15-25/session</div>
+      <div class="card-top"><span class="card-emoji">🏙️</span><h3>London Therapy Foundation</h3></div>
+      <p>£10-25/session. No waiting list. No limit on sessions. Open 9am-10pm weekdays. London-based but online sessions available. Long-term therapy at short-term prices.</p>
+      <a href="https://londontherapyfoundation.com" class="card-link" style="color:var(--amber);border-color:rgba(255,171,64,0.3);" target="_blank" rel="noopener noreferrer">londontherapyfoundation.com →</a>
+    </div>
+
+    <div class="card amber">
+      <div class="tag tag-amber">£15-45/session</div>
+      <div class="card-top"><span class="card-emoji">🌿</span><h3>Anxiety UK</h3></div>
+      <p>Specialist in anxiety disorders. Reduced rates for low income. Therapy, self-help, peer support. If anxiety is the main problem — more targeted than a general counsellor.</p>
+      <a href="https://www.anxietyuk.org.uk" class="card-link" style="color:var(--amber);border-color:rgba(255,171,64,0.3);" target="_blank" rel="noopener noreferrer">anxietyuk.org.uk →</a>
+    </div>
+
+    <div class="card amber">
+      <div class="tag tag-amber">Free Search Tool</div>
+      <div class="card-top"><span class="card-emoji">🔍</span><h3>BACP Therapist Finder</h3></div>
+      <p>Filter by low-cost and your postcode. The BACP directory includes accredited therapists — filter specifically for those offering reduced rates. Skip anyone over £40/session unless you can afford it.</p>
+      <a href="https://www.bacp.co.uk/search/Therapists" class="card-link" style="color:var(--amber);border-color:rgba(255,171,64,0.3);" target="_blank" rel="noopener noreferrer">Find a therapist →</a>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- SPECIALIST -->
+<div id="self-help" class="section">
+  <div class="section-label green">Specialist Help</div>
+  <h2>Specific Situations</h2>
+  <p class="sub">The right support for your actual problem — not just generic counselling.</p>
+
+  <div class="card-grid">
+    <div class="card green">
+      <div class="tag tag-green">Free</div>
+      <div class="card-top"><span class="card-emoji">💔</span><h3>Cruse — Bereavement</h3></div>
+      <p>Lost someone — or a pet. Cruse provides free specialist bereavement counselling. You don't need a GP. Call 0808 808 1677 or find local support online.</p>
+      <a href="https://www.cruse.org.uk" class="card-link green" target="_blank" rel="noopener noreferrer">cruse.org.uk →</a>
+    </div>
+
+    <div class="card green">
+      <div class="tag tag-green">Free</div>
+      <div class="card-top"><span class="card-emoji">⚔️</span><h3>SSAFA — Armed Forces</h3></div>
+      <p>Veterans, serving personnel, families. Free counselling and mental health support. No waiting, no referral. If you've served — this is for you.</p>
+      <a href="https://www.ssafa.org.uk" class="card-link green" target="_blank" rel="noopener noreferrer">ssafa.org.uk →</a>
+    </div>
+
+    <div class="card green">
+      <div class="tag tag-green">Free</div>
+      <div class="card-top"><span class="card-emoji">🌸</span><h3>Rape Crisis</h3></div>
+      <p>Free specialist support for survivors of rape and sexual abuse. Counselling, helplines, local centres. No GP referral needed. Confidential.</p>
+      <a href="https://rapecrisis.org.uk" class="card-link green" target="_blank" rel="noopener noreferrer">rapecrisis.org.uk →</a>
+    </div>
+
+    <div class="card green">
+      <div class="tag tag-green">Free</div>
+      <div class="card-top"><span class="card-emoji">🤛</span><h3>Victim Support</h3></div>
+      <p>Crime, domestic abuse, trauma. Free emotional support and practical help whether or not you've reported to police. Available to everyone.</p>
+      <a href="https://www.victimsupport.org.uk" class="card-link green" target="_blank" rel="noopener noreferrer">victimsupport.org.uk →</a>
+    </div>
+
+    <div class="card green">
+      <div class="tag tag-green">Free · Under 25</div>
+      <div class="card-top"><span class="card-emoji">🌱</span><h3>Young Minds</h3></div>
+      <p>Mental health support for young people and parents. Crisis text line, parents helpline, online resources. For under-25s or anyone supporting a young person.</p>
+      <a href="https://www.youngminds.org.uk" class="card-link green" target="_blank" rel="noopener noreferrer">youngminds.org.uk →</a>
+    </div>
+
+    <div class="card green">
+      <div class="tag tag-green">Free · All Ages</div>
+      <div class="card-top"><span class="card-emoji">🗺️</span><h3>Hub of Hope — Find Everything</h3></div>
+      <p>The single best tool for finding local mental health support. Enter your postcode. Filter by your need. 13,000+ services. Download the app or use the website.</p>
+      <a href="https://hubofhope.co.uk" class="card-link green" target="_blank" rel="noopener noreferrer">hubofhope.co.uk →</a>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- HONEST GUIDE -->
+<div id="honest" class="section">
+  <div class="section-label" style="color:var(--red);">⚠️ Honest Guide</div>
+  <h2>What Actually Works — Our Verdict</h2>
+  <p class="sub">No sugar-coating. Here's what Tom thinks of each option.</p>
+
+  <div class="rating-box">
+    <div class="rating-icon">📞</div>
+    <div>
+      <div class="verdict verdict-yes">✅ Use This</div>
+      <h3>Samaritans 116 123</h3>
+      <p>Still the gold standard. 24/7, human, free, no waiting. For when it's 2am and you need a voice. Not therapy — but sometimes that's not what you need right now.</p>
+    </div>
+  </div>
+
+  <div class="rating-box">
+    <div class="rating-icon">💬</div>
+    <div>
+      <div class="verdict verdict-yes">✅ Use This</div>
+      <h3>Shout (Text 85258)</h3>
+      <p>If you can't talk but can type. Clinically led. Good for people who freeze on phone calls. Works.</p>
+    </div>
+  </div>
+
+  <div class="rating-box">
+    <div class="rating-icon">🧠</div>
+    <div>
+      <div class="verdict verdict-yes">✅ Tom Uses This</div>
+      <h3>Everyturn / Overcome.org</h3>
+      <p>Lived experience workers and self-paced CBT. Real. Works. Honest. Tom's personal recommendation.</p>
+    </div>
+  </div>
+
+  <div class="rating-box">
+    <div class="rating-icon">🏥</div>
+    <div>
+      <div class="verdict verdict-maybe">⚠️ List It, Be Honest</div>
+      <h3>NHS Talking Therapies</h3>
+      <p>118,000+ waiting for first appointment (Dec 2025). Self-refer — don't wait for a GP. But be prepared to wait months. Do everything else on this page while you wait.</p>
+    </div>
+  </div>
+
+  <div class="rating-box">
+    <div class="rating-icon">☎️</div>
+    <div>
+      <div class="verdict verdict-maybe">⚠️ Varies</div>
+      <h3>NHS 111 Option 2</h3>
+      <p>Rolling out nationally April 2026. Some areas great, others awful. Worth calling if you're in acute distress. Don't rely on it as your only plan.</p>
+    </div>
+  </div>
+
+  <div class="rating-box">
+    <div class="rating-icon">🚨</div>
+    <div>
+      <div class="verdict verdict-no">❌ Last Resort</div>
+      <h3>Crisis Team / A&E</h3>
+      <p>Not saying don't go — if you're in danger, go. But crisis teams are stretched, responses vary wildly, and A&E for mental health is often distressing rather than helpful. Use everything else first. A&E if you're unsafe.</p>
+    </div>
+  </div>
+
+  <div class="rating-box">
+    <div class="rating-icon">🤐</div>
+    <div>
+      <div class="verdict verdict-no">❌ Skip</div>
+      <h3>Generic Counselling Directories</h3>
+      <p>Most lead to £60-80/session private therapists. Useless if you're skint. Use the specific services on this page instead — they're filtered for free and low-cost.</p>
+    </div>
+  </div>
+</div>
+
+<!-- SHARE -->
+<div class="share-nudge">
+  <h3>Someone you know is struggling right now</h3>
+  <p>You might not know who. Share this page — it might be the thing someone needed at 2am.</p>
+  <a href="https://wa.me/?text=Free%20mental%20health%20help%20UK%20%F0%9F%92%99%20https%3A%2F%2Fsmallville1979.github.io%2Fmental-health%2F" class="share-btn" target="_blank" rel="noopener noreferrer">📲 Share on WhatsApp</a>
+</div>
+
+<!-- NETWORK -->
+<div class="network-section">
+  <h2>More Free Help</h2>
+  <div class="network-grid">
+    <a href="https://smallville1979.github.io/emergency/" class="net-link"><span>🚨</span>Emergency Help</a>
+    <a href="https://smallville1979.github.io/benefits-guide/" class="net-link"><span>💷</span>Benefits Guide</a>
+    <a href="https://smallville1979.github.io/free-stuff/" class="net-link"><span>🎁</span>Free Stuff</a>
+    <a href="https://smallville1979.github.io/need-food/" class="net-link"><span>🍎</span>Need Food</a>
+    <a href="https://smallville1979.github.io/smart-broke/" class="net-link"><span>🧠</span>Smart Broke</a>
+    <a href="https://smallville1979.github.io/no-loans/" class="net-link"><span>🚫</span>No Loans</a>
+  </div>
+</div>
+
+</body>
+</html>
